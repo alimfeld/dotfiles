@@ -196,16 +196,3 @@ require('oil').setup({
 })
 
 vim.keymap.set("n", "-", "<cmd>Oil<cr>", { desc = "Open Parent Directory" })
-
--- -----------------------------------------------------------------------------
--- Markdown rendering (render-markdown.nvim)
--- -----------------------------------------------------------------------------
-
-vim.pack.add({ 'https://github.com/MeanderingProgrammer/render-markdown.nvim' })
-
-require('render-markdown').setup({
-  anti_conceal = { enabled = false },  -- always render, no raw text on cursor line
-  quote = { repeat_linebreak = true }, -- continue quote bar on wrapped lines
-})
-
-vim.keymap.set("n", "<leader>m", "<cmd>RenderMarkdown toggle<CR>", { desc = "Toggle [m]arkdown rendering" })
