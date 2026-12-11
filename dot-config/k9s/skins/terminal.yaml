@@ -73,7 +73,8 @@ k9s:
     yaml:
       keyColor: blue
       colonColor: gray
-      valueColor: default
+      # Not "default": tview highlights search matches by swapping fg/bg, so a default fg renders invisibly.
+      valueColor: green
     logs:
       fgColor: default
       bgColor: default
