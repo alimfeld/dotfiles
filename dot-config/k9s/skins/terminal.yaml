@@ -1,0 +1,84 @@
+# Uses only "default" + the 16 ANSI palette names (tcell: maroon/green/olive/navy/purple/teal/silver/gray/red/lime/yellow/blue/fuchsia/aqua)
+# so k9s follows the terminal theme, incl. Ghostty's automatic light/dark switch. Hex/W3C names would pin one mode.
+k9s:
+  body:
+    fgColor: default
+    bgColor: default
+    logoColor: blue
+  prompt:
+    fgColor: default
+    bgColor: default
+    suggestColor: gray
+  info:
+    fgColor: purple
+    sectionColor: default
+  dialog:
+    fgColor: default
+    bgColor: default
+    buttonFgColor: default
+    buttonBgColor: purple
+    buttonFocusFgColor: default
+    buttonFocusBgColor: blue
+    labelFgColor: olive
+    fieldFgColor: default
+  frame:
+    border:
+      fgColor: gray
+      focusColor: blue
+    menu:
+      fgColor: default
+      keyColor: blue
+      numKeyColor: purple
+    crumbs:
+      fgColor: default
+      bgColor: default
+      activeColor: blue
+    status:
+      newColor: teal
+      modifyColor: blue
+      addColor: green
+      pendingColor: olive
+      errorColor: red
+      highlightColor: purple
+      killColor: gray
+      completedColor: gray
+    title:
+      fgColor: default
+      bgColor: default
+      highlightColor: purple
+      counterColor: blue
+      filterColor: teal
+  views:
+    charts:
+      bgColor: default
+      defaultDialColors: [blue, red]
+      defaultChartColors: [blue, red]
+    table:
+      fgColor: default
+      bgColor: default
+      cursorFgColor: default
+      cursorBgColor: gray
+      markColor: olive
+      header:
+        fgColor: default
+        bgColor: default
+        sorterColor: teal
+    xray:
+      fgColor: default
+      bgColor: default
+      cursorColor: gray
+      cursorTextColor: default
+      graphicColor: blue
+      showIcons: false
+    yaml:
+      keyColor: blue
+      colonColor: gray
+      valueColor: default
+    logs:
+      fgColor: default
+      bgColor: default
+      indicator:
+        fgColor: default
+        bgColor: default
+        toggleOnColor: green
+        toggleOffColor: gray

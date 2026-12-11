@@ -5,6 +5,7 @@ brew "neovim"
 
 # Supporting TUIs
 brew "lazygit"
+brew "k9s"
 
 # Dependencies
 brew "stow"
