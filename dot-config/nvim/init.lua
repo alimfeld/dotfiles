@@ -39,11 +39,11 @@ vim.keymap.set({ "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, de
 -- Diagnostics
 vim.diagnostic.config({ virtual_text = true })
 
--- Highlight when yanking
-vim.api.nvim_create_autocmd('TextYankPost', {
-  desc = 'Highlight when yanking (copying) text',
+-- Highlight yanked/put text
+vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
+  desc = 'Highlight yanked/put text',
   group = vim.api.nvim_create_augroup('my.hl_on_yank', {}),
-  callback = function() vim.hl.on_yank() end,
+  callback = function() vim.hl.hl_op() end,
 })
 
 -- UI2: No "Press ENTER" messages
