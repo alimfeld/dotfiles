@@ -24,7 +24,6 @@ brew "tree-sitter-cli"
 # Language servers
 brew "bash-language-server"
 brew "lua-language-server"
-brew "marksman"
 brew "pyright"
 brew "ruff"
 brew "typescript"
