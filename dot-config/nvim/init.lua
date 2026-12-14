@@ -181,18 +181,7 @@ miniclue.setup({
 })
 
 -- -----------------------------------------------------------------------------
--- File explorer (oil.nvim)
+-- File explorer (builtin dir, read-only)
 -- -----------------------------------------------------------------------------
 
-vim.pack.add({ 'https://github.com/stevearc/oil.nvim' })
-
-require('oil').setup({
-  skip_confirm_for_simple_edits = true,
-  keymaps = {
-    -- disable default keymaps which interfere with tmux-navigator
-    ["<C-h>"] = false, -- select (horizontal)
-    ["<C-l>"] = false, -- refresh
-  },
-})
-
-vim.keymap.set("n", "-", "<cmd>Oil<cr>", { desc = "Open Parent Directory" })
+vim.keymap.set("n", "-", "<Plug>(nvim-dir-up)", { desc = "Open Parent Directory" })
